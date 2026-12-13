@@ -246,10 +246,36 @@
     });
   }
 
+  /* ---------- Certifications : bouton « Voir le certificat » et ordre ----------
+     Chaque certification porte data-cert-url. Si l'URL est renseignée (http/https),
+     le bouton est ajouté s'il manque ; les certifications avec lien passent en premier. */
+  function initCertifications() {
+    document.querySelectorAll(".cert-list").forEach(function (list) {
+      var withLink = [];
+      var withoutLink = [];
+      list.querySelectorAll(".cert").forEach(function (item) {
+        var url = (item.getAttribute("data-cert-url") || "").trim();
+        if (!/^https?:\/\//i.test(url)) { withoutLink.push(item); return; }
+        if (!item.querySelector(".cert-link")) {
+          var a = document.createElement("a");
+          a.className = "cert-link";
+          a.href = url;
+          a.target = "_blank";
+          a.rel = "noopener";
+          a.innerHTML = 'Voir le certificat <i class="bi bi-arrow-up-right" aria-hidden="true"></i><span class="visually-hidden-x"> (nouvel onglet)</span>';
+          (item.querySelector(":scope > div") || item).appendChild(a);
+        }
+        withLink.push(item);
+      });
+      withLink.concat(withoutLink).forEach(function (item) { list.appendChild(item); });
+    });
+  }
+
   function init() {
     initTheme();
     initScrollUi();
     initTyped();
+    initCertifications();
     initObservers();
     initContactForm();
   }
