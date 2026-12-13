@@ -1,150 +1,186 @@
 <!DOCTYPE html>
-<html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Glenn TCHAMAGAM</title>
-        <!-- Favicon-->
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Custom Google font-->
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@100;200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet" />
-        <!-- Bootstrap icons-->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css" rel="stylesheet" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body class="d-flex flex-column h-100">
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil — Glenn Tchamagam | Data Analyst BI</title>
+  <meta name="description" content="Glenn Tchamagam, alternant Data Analyst / BI chez Sepur et étudiant en M2 Big Data & Data Engineering à EPITECH Paris : rapports Power BI, Microsoft Fabric, data engineering et IA.">
+  <meta name="author" content="Glenn Tchamagam">
+  <meta name="theme-color" content="#0b1220">
+  <link rel="canonical" href="https://portfolio-tchamagamglenn.netlify.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Glenn Tchamagam — Portfolio">
+  <meta property="og:title" content="Glenn Tchamagam | Data Analyst BI">
+  <meta property="og:description" content="Alternant Data Analyst / BI chez Sepur. Rapports Power BI, Microsoft Fabric, data engineering et IA.">
+  <meta property="og:url" content="https://portfolio-tchamagamglenn.netlify.app/">
+  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+  <script>(function(){var d=document.documentElement,t=null;d.className+=" js";try{t=localStorage.getItem("theme")}catch(e){}if(t!=="light"&&t!=="dark"){t=window.matchMedia&&window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"}d.setAttribute("data-theme",t)})();</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/theme.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
 
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" aria-label="Navigation principale">
+      <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="brand-mark" aria-hidden="true">GT</span>Glenn Tchamagam</a>
+        <div class="d-flex align-items-center gap-2 order-lg-last ms-lg-3">
+          <button class="theme-toggle" type="button" aria-label="Changer de thème">
+            <i class="bi bi-moon-stars" aria-hidden="true"></i>
+            <i class="bi bi-sun" aria-hidden="true"></i>
+          </button>
+          <button class="nav-burger d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir ou fermer le menu">
+            <i class="bi bi-list" aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="projects.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
 
-
-<!-- Bouton flottant -->
-<div id="chatbot-button">🤖</div>
-
-<!-- Fenêtre du chatbot -->
-<div id="chatbot-container">
-  <div class="chatbot-header">
-    <span>McDonald's AI Assistant</span>
-    <button id="close-chatbot">✖</button>
-  </div>
-
-  <div id="chatbot-messages"></div>
-
-  <div class="chatbot-input">
-    <input
-      type="text"
-      id="user-input"
-      placeholder="Pose une question sur les burgers..."
-    />
-    <button id="send-btn">Envoyer</button>
-  </div>
-</div>
-
-
-        <main class="flex-shrink-0">
-            <!-- Navigation-->
-            <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
-                <div class="container px-5">
-                    <a class="navbar-brand" href="index.html"><span class="fw-bolder text-primary">Glenn TCHAMAGAM</span></a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
-                            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
-                            <li class="nav-item"><a class="nav-link" href="about.html">Compétences</a></li>
-                            <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
-                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </nav>
-            <!-- Header-->
-            <header class="py-5" >
-                <div class="container px-5 pb-5">
-                    <div class="row gx-5 align-items-center">
-                        <div class="col-xxl-5">
-                            <!-- Header text content-->
-                            <div class="text-center text-xxl-start" >
-                                <!-- <div class="badge bg-gradient-primary-to-secondary text-white mb-4"><div class="text-uppercase">Design &middot; Development &middot; Marketing</div></div> -->
-                                  <div class="badge bg-gradient-primary-to-secondary text-white mb-4 "><div class="text-uppercase">Étudiant M2 Big Data </div></div> 
-                                <!--  <div class="badge bg-gradient-primary-to-secondary text-white mb-4 "><div class="text-uppercase">Ingénieur Génie Logiciel diplômé  </div></div> -->
-                                <!--  <div class="badge bg-gradient-primary-to-secondary text-white mb-4 "><div class="text-uppercase">Futur Data Engineer/Scientist </div></div> -->
-                                <div class="fs-3 fw-light text-muted">Étudiant en M2 Big Data à EPITECH Paris, Mon objectif est de mettre en pratique mes compétences lors d’une  <span class="text-gradient d-inline"> Alternance de 12 mois pour mon M2 dès 01/09/2026 rythme 4 jours en entreprise / 1 jour à l'école (le vendredi) Avec 1 semaine de formation
-toutes les 9 semaines</span>. Je suis également ouvert à une alternance de 24 mois</div>
-                                <!-- <h1 class="display-3 fw-bolder mb-5"><span class="text-gradient d-inline">Get online and grow fast</span></h1> -->
-                                 <h2 class="display-3 fw-bolder mb-5"><span class="text-gradient d-inline">Data Analyst/Data Engineer </span></h2>
-                                <div class="d-grid gap-3 d-sm-flex justify-content-sm-center justify-content-xxl-start mb-3">
-                                    <a class="btn btn-primary btn-lg px-5 py-3 me-sm-3 fs-6 fw-bolder" href="about.html">Compétences</a>
-                                    <a class="btn btn-outline-dark btn-lg px-5 py-3 fs-6 fw-bolder" href="projects.html">Projects</a>
-                                </div>
-                            </div>
-                        </div>
-                        
-                    </div>
-                </div>
-            </header>
-            <!-- About Section-->
-            <section class="bg-light py-5">
-                <div class="container px-5">
-                    <div class="row gx-5 justify-content-center">
-                        <div class="col-xxl-8">
-                            <div class="text-center my-5">
-                                <h2 class="display-5 fw-bolder"><span class="text-gradient d-inline">About Me</span></h2>
-                                <p class="lead fw-light mb-4">Je m’appelle Glenn Tchamagam, étudiant en M2 Big Data à EPITECH Paris.
-                                    Je possède une expérience en analyse de données, reporting, Business Intelligence, Data Engineering, Automatisation et IA Générative. 
-                                    À l’aise avec Power BI, SQL, Excel, Python, PySpark et l'IA Générative; je contribue à la production d’indicateurs fiables, au contrôle de la qualité 
-                                    des données, au developpement des reporting, à l’automatisation des traitements...
-                                </p>
-                                <p class="text-muted">
-                                    <span class="text-gradient d-inline">Téléphone:</span>+33 759355951
-                                    </p>
-                                 <p class="text-muted">  
-                                    <span class="text-gradient d-inline">Mail:</span>glennwouagam@gmail.com 
-                                </p> 
-                                <p class="text-muted"> 
-                                    <span class="text-gradient d-inline">Mobilité:</span>France entière
-                                    </p> 
-                                
-                                <div class="d-flex justify-content-center fs-2 gap-4">
-                                    <!-- <a class="text-gradient" href="#!"><i class="bi bi-twitter"></i></a> -->
-                                    <a class="text-gradient" href="https://www.linkedin.com/in/glenn-tchamagam"><i class="bi bi-linkedin"></i></a>
-                                    <a class="text-gradient" href="https://wa.me/33759355951"><i class="bi bi-whatsapp"></i></a>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <!-- Call to action section-->
-            <section class="py-5 bg-gradient-primary-to-secondary text-white">
-                <div class="container px-5 my-5">
-                    <div class="text-center">
-                        <h2 class="display-4 fw-bolder mb-4">Let's build something together</h2>
-                        <a class="btn btn-outline-light btn-lg px-5 py-3 fs-6 fw-bolder" href="contact.html">Contact me</a>
-                    </div>
-                </div>
-            </section>
-        </main>
-        <!-- Footer-->
-        <footer class="bg-white py-4 mt-auto">
-            <div class="container px-5">
-                <div class="row align-items-center justify-content-between flex-column flex-sm-row">
-                    <div class="col-auto"><div class="small m-0">Design &copy; By Glenn TCHAMAGAM</div></div>
-                    <div class="col-auto">
-                        <!-- <a class="small" href="#!">Privacy</a>
-                        <span class="mx-1">&middot;</span>
-                        <a class="small" href="#!">Terms</a>
-                        <span class="mx-1">&middot;</span>
-                        <a class="small" href="#!">Contact</a> -->
-                    </div>
-                </div>
+  <main id="contenu">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-10 col-xl-9">
+            <span class="badge-pill"><span class="dot" aria-hidden="true"></span>Alternant Data Analyst / BI chez Sepur</span>
+            <h1 class="hero-title" id="hero-title">Glenn Tchamagam</h1>
+            <p class="hero-typed" data-typed="Data Analyst|BI Developer|Data &amp; IA">
+              <span class="visually-hidden-x">Data Analyst · BI Developer · Data &amp; IA</span>
+              <span aria-hidden="true"><span class="typed-text">Data Analyst</span><span class="typed-cursor"></span></span>
+            </p>
+            <p class="hero-pitch">Je conçois des rapports BI qui aident les équipes métier à prendre de meilleures décisions — de la donnée brute jusqu'au déploiement en production, avec Microsoft Fabric, Power BI et l'IA.</p>
+            <p class="hero-sub"><i class="bi bi-mortarboard text-accent" aria-hidden="true"></i>M2 Big Data &amp; Data Engineering à EPITECH Paris</p>
+            <div class="btn-row">
+              <a class="btn-accent" href="projects.html">Voir mes projets <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+              <a class="btn-ghost" href="CV%20Glenn%20TCHAMAGAM%20Alternance%20Data.pdf" download><i class="bi bi-download" aria-hidden="true"></i>Télécharger mon CV</a>
+              <a class="btn-ghost" href="contact.html"><i class="bi bi-envelope" aria-hidden="true"></i>Me contacter</a>
             </div>
-        </footer>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-    </body>
+          </div>
+        </div>
+
+        <!-- TODO SEPUR : valeurs provisoires des compteurs, à mettre à jour (rapports BI déployés chez Sepur notamment) -->
+        <div class="stats reveal">
+          <div class="stat" data-count="2">
+            <span class="stat-value"><span class="num">2</span></span>
+            <span class="stat-label">Rapports BI déployés</span>
+          </div>
+          <div class="stat" data-count="6">
+            <span class="stat-value"><span class="num">6</span></span>
+            <span class="stat-label">Projets data</span>
+          </div>
+          <div class="stat" data-count="5">
+            <span class="stat-value"><span class="num">5</span></span>
+            <span class="stat-label">Certifications</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Domaines -->
+    <section class="section section-alt" aria-labelledby="domaines-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Ce que je fais</span>
+          <h2 class="section-title" id="domaines-title">De la donnée brute à la décision</h2>
+        </div>
+        <div class="row g-3 g-lg-4 row-cols-1 row-cols-md-3">
+          <div class="col reveal">
+            <article class="card-x card-hover">
+              <span class="icon-tile" aria-hidden="true"><i class="bi bi-bar-chart-line"></i></span>
+              <h3>Reporting &amp; BI</h3>
+              <p>Rapports Power BI, mesures DAX et indicateurs clés pour le pilotage des équipes métier.</p>
+            </article>
+          </div>
+          <div class="col reveal">
+            <article class="card-x card-hover">
+              <span class="icon-tile" aria-hidden="true"><i class="bi bi-diagram-3"></i></span>
+              <h3>Data engineering</h3>
+              <p>Préparation, qualité et modélisation des données avec SQL, Python, PySpark et Microsoft Fabric.</p>
+            </article>
+          </div>
+          <div class="col reveal">
+            <article class="card-x card-hover">
+              <span class="icon-tile" aria-hidden="true"><i class="bi bi-stars"></i></span>
+              <h3>IA générative</h3>
+              <p>Assistants RAG, automatisation des traitements et intégration de l'IA dans les usages BI.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section class="section" aria-labelledby="apropos-title">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-7 reveal">
+            <span class="eyebrow">À propos</span>
+            <h2 class="section-title" id="apropos-title">Des indicateurs fiables, des rapports utiles</h2>
+            <p class="section-lead">Alternant Data Analyst / BI chez Sepur et étudiant en M2 Big Data &amp; Data Engineering à EPITECH Paris, j'ai une expérience en analyse de données, reporting, Business Intelligence, data engineering, automatisation et IA générative.</p>
+            <p class="section-lead">À l'aise avec Power BI, SQL, Excel, Python et PySpark, je contribue à la production d'indicateurs fiables, au contrôle de la qualité des données, au développement de rapports et à l'automatisation des traitements.</p>
+            <a class="card-link" href="about.html">Découvrir mon parcours <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+          <div class="col-lg-5 reveal">
+            <div class="card-x">
+              <h3>Coordonnées</h3>
+              <ul class="contact-list">
+                <li><a href="tel:+33759355951"><i class="bi bi-telephone" aria-hidden="true"></i>07 59 35 59 51</a></li>
+                <li><a href="mailto:glennwouagam@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i>glennwouagam@gmail.com</a></li>
+                <li><span><i class="bi bi-geo-alt" aria-hidden="true"></i>Mobilité : Île-de-France / France</span></li>
+              </ul>
+              <div class="social-row">
+                <a class="icon-btn" href="https://www.linkedin.com/in/glenn-tchamagam" target="_blank" rel="noopener" aria-label="LinkedIn (nouvel onglet)"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+                <a class="icon-btn" href="https://wa.me/33759355951" target="_blank" rel="noopener" aria-label="WhatsApp (nouvel onglet)"><i class="bi bi-whatsapp" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appel à l'action -->
+    <section class="section pt-0" aria-labelledby="cta-title">
+      <div class="container">
+        <div class="cta reveal">
+          <h2 id="cta-title">Un projet data ou BI à discuter ?</h2>
+          <p>Échangeons sur vos besoins de reporting, de modélisation ou d'automatisation.</p>
+          <div class="btn-row">
+            <a class="btn-accent" href="contact.html">Me contacter <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2026 Glenn Tchamagam</p>
+      <ul class="footer-links">
+        <li><a href="mailto:glennwouagam@gmail.com">E-mail</a></li>
+        <li><a href="https://www.linkedin.com/in/glenn-tchamagam" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://wa.me/33759355951" target="_blank" rel="noopener">WhatsApp</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Retour en haut de la page"><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
 </html>
