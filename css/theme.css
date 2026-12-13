@@ -342,14 +342,7 @@ a:hover { color: var(--text); }
 }
 @keyframes blink { 50% { opacity: 0; } }
 
-.hero-pitch { max-width: 65ch; font-size: clamp(1.02rem, 2.2vw, 1.18rem); line-height: 1.7; margin: 1.25rem 0 2rem; }
-.hero-role {
-  font-weight: 700;
-  background: var(--gradient-text);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-}
+.hero-pitch { max-width: 56ch; font-size: clamp(1.02rem, 2.2vw, 1.18rem); line-height: 1.7; margin: 1.25rem 0 2rem; }
 
 /* ---------- 7. Compteurs ---------- */
 .stats {
