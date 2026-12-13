@@ -360,7 +360,9 @@ a:hover { color: var(--text); }
   border-color: var(--accent);
   box-shadow: var(--shadow);
 }
-.card-x h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+.card-x h3,
+.card-x .h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
+.project-card .h3 { font-size: 1.2rem; }
 .card-x p:last-child { margin-bottom: 0; }
 
 .icon-tile {
@@ -551,7 +553,8 @@ a:hover { color: var(--text); }
 textarea.input { min-height: 9rem; resize: vertical; }
 .input[aria-invalid="true"] { border-color: var(--danger); }
 
-.field-error { display: block; min-height: 1.2em; margin-top: 0.3rem; color: var(--danger); font-size: 0.85rem; }
+.field-error { display: block; margin-top: 0.3rem; color: var(--danger); font-size: 0.85rem; }
+.field-error:empty { display: none; }
 
 .hp-field {
   position: absolute !important;
@@ -590,6 +593,7 @@ textarea.input { min-height: 9rem; resize: vertical; }
   text-align: center;
 }
 .cta h2 { font-size: clamp(1.5rem, 4vw, 2.2rem); }
+.cta p { max-width: 52ch; margin-inline: auto; }
 .cta .btn-row { justify-content: center; margin-top: 1.5rem; }
 
 .site-footer {
