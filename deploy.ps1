@@ -14,8 +14,8 @@ param(
 $ErrorActionPreference = 'Stop'
 
 # --- Paramètres -------------------------------------------------------------
-# Site Netlify ciblé (nom du site existant). Ne pas modifier.
-$NetlifySite = 'portfolio-tchamagamglenn'
+# Site Netlify ciblé : ID du site existant « portfolio-tchamagamglenn ». Ne pas modifier.
+$NetlifySite = 'fac597fa-5728-4aa4-8ece-10ec15b0d26c'
 # Nom EXACT du CV lié sur le site : le remplacer en gardant ce nom.
 $CvFile      = 'CV Glenn TCHAMAGAM Alternance Data.pdf'
 # Dossier temporaire de déploiement, HORS du projet.
@@ -60,9 +60,9 @@ Get-ChildItem -Path $OutDir -Recurse -File |
 $netlifyArgs = @('deploy', "--dir=$OutDir", "--site=$NetlifySite", '--no-build', '--json')
 if ($Prod) {
   $netlifyArgs += '--prod'
-  Write-Host "Déploiement en PRODUCTION sur $NetlifySite..." -ForegroundColor Yellow
+  Write-Host "Déploiement en PRODUCTION sur portfolio-tchamagamglenn..." -ForegroundColor Yellow
 } else {
-  Write-Host "Déploiement de PRÉVISUALISATION sur $NetlifySite..." -ForegroundColor Yellow
+  Write-Host "Déploiement de PRÉVISUALISATION sur portfolio-tchamagamglenn..." -ForegroundColor Yellow
 }
 
 $raw = & netlify @netlifyArgs
